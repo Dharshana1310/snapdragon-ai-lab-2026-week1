@@ -1,0 +1,1 @@
+# snapdragon-ai-lab-2026-week1
