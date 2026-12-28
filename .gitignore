@@ -1,0 +1,15 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & environment files (never commit!)
+.env
+*.key
+*.pem
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
